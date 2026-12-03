@@ -1,0 +1,24 @@
+╭────────────────────────╮╭────────────────────────────────────────────────────╮
+│Moons                   ││which agents?                                       │
+│○ moon-a-ui             ││                                                    │
+│  claude                ││moon-a-ui                                           │
+│                        ││Checking.                                           │
+│←/→ switch              ││                                                    │
+│ctrl+c quit             ││⚙ atlana/validate {"path": "packs"}                 │
+│                        ││                                                    │
+│                        ││↳ atlana/validate result                            │
+│                        ││packs/a: ok                                         │
+│                        ││packs/b: ok                                         │
+│                        ││                                                    │
+│                        ││· MCP server "broken" is not available (failed); the│
+│                        ││moon goes on without it                             │
+│                        ││                                                    │
+│                        ││moon-a-ui                                           │
+│                        ││All packs are valid.                                │
+│                        │╰────────────────────────────────────────────────────╯
+│                        │╭────────────────────────────────────────────────────╮
+│                        ││Message the moon · Enter sends · Alt+Enter new line │
+│                        ││· Esc cancels                                       │
+│                        ││                                                    │
+╰────────────────────────╯╰────────────────────────────────────────────────────╯
+ moon-a-ui · claude · idle · tokens 120 in / 34 out                             

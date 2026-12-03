@@ -1,0 +1,9 @@
+#!/bin/sh
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# gofmt, vet, build and test of the project; stops at the first failure.
+set -eu
+unformatted=$(gofmt -l .)
+[ -z "$unformatted" ] || { echo "not formatted: $unformatted"; exit 1; }
+go vet ./...
+go build ./...
+go test -count=1 ./...

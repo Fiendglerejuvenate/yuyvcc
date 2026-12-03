@@ -1,0 +1,2 @@
+$CWD/bad/moons/x/moon.yaml:role: unknown role "boss": use worker, orchestrator or watcher, or a role defined under roles: in moons.yaml
+1 error(s)

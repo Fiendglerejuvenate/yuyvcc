@@ -1,0 +1,17 @@
+{
+  "issues": [
+    {
+      "file": "$CWD/bad/moons/x/moon.yaml",
+      "field": "role",
+      "code": "invalid_role",
+      "message": "unknown role \"boss\": use worker, orchestrator or watcher, or a role defined under roles: in moons.yaml"
+    }
+  ],
+  "moons": [
+    "moon-x"
+  ],
+  "ok": false,
+  "roles": {
+    "moon-x": "boss"
+  }
+}

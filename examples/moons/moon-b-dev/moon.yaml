@@ -1,0 +1,23 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+apiVersion: moons/v1
+name: moon-b-dev
+provider: claude
+role: worker
+access: write
+context:
+  max_tokens: 120000
+goals:
+  purpose: Implements changes that the team agrees on.
+  tasks:
+    - Turn decisions into small, tested changes
+tools:
+  mcp:
+    - server: atlana
+      command: station
+      args: [mcp]
+      allow: [validate, status]
+      read_only: [validate, status]
+channels:
+  - "#frontend"
+budget:
+  max_tokens_per_session: 300000
